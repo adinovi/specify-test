@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+
+# Test artifacts
+coverage/
+.nyc_output/
+
+# Logs
+*.log
+
+# Environment variables
+.env*
+
+# Editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+
+# Specs and documentation not for publish
+.specify/
+.github/
+specs/
+tests/
+coverage/
